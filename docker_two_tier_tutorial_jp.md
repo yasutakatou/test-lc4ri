@@ -45,10 +45,7 @@ Docker version 29.4.3, build 055a478
 ```bash
 mkdir -p ./docker-tutorial
 cd ./docker-tutorial
-```
-
-
-
+	
 
 ### 確認
 
