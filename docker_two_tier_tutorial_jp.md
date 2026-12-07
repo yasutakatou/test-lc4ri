@@ -84,7 +84,7 @@ bquote>
 
 Nginx が返す HTML ページを用意します。
 
-- write: ./index.html
+  - write: ./index.html
 ```
 <!DOCTYPE html>
 <html lang="ja">
@@ -94,6 +94,9 @@ Nginx が返す HTML ページを用意します。
   <p>Web/DB 二階層システムへようこそ。</p>
 </body>
 </html>
+```
+```output
+[wrote /Users/yasutakakato/Desktop/test-lc4ri/index.html]
 ```
 
 
