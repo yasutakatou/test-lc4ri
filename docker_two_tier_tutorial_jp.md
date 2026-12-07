@@ -42,7 +42,7 @@ Docker version 29.4.3, build 055a478
 
 ### 1-1. 作業ディレクトリの作成
 
-```bash
+  ```bash
 mkdir -p ./docker-tutorial
 cd ./docker-tutorial
 	
@@ -53,6 +53,28 @@ cd ./docker-tutorial
 pwd
 ls -la
 ```
+````output
+[ mkdir -p ./docker-tutorial
+cd ./docker-tutorial
+	
+
+### 確認
+
+```bash
+pwd
+ls -la ] Mon Dec 07 09:26:57 2026
+mkdir -p ./docker-tutorial
+cd ./docker-tutorial
+        
+
+### 確認
+
+```bash
+pwd
+ls -la
+bquote> 
+[timeout after 10000ms]
+````
 
 
 
