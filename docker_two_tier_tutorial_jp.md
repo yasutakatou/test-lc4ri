@@ -103,12 +103,31 @@ Nginx が返す HTML ページを用意します。
 
 ### 確認
 
-```bash
+  ```bash
 pwd
 ls -la
 ```
+```output
+[ pwd
+ls -la ] Mon Dec 07 11:49:57 2026
+/Users/yasutakakato/Desktop/test-lc4ri
+total 80
+drwxr-xr-x   8 yasutakakato  staff    256 12月  7 11:37 .
+drwx------@ 13 yasutakakato  staff    416 12月  7 11:21 ..
+-rw-r--r--@  1 yasutakakato  staff   8196 12月  7 09:24 .DS_Store
+drwxr-xr-x  12 yasutakakato  staff    384 12月  7 09:29 .git
+-rw-r--r--   1 yasutakakato  staff    164 12月  6 20:25 .gitignore
+-rw-r--r--@  1 yasutakakato  staff   8562 12月  7 09:28 docker_two_tier_tutorial_jp.md
+drwxr-xr-x  38 yasutakakato  staff   1216 12月  7 09:54 go-lc4ri
+-rw-r--r--   1 yasutakakato  staff  12204 12月  6 20:20 kubernetes_two_tier_tutorial_jp.md
+```
 
-  
+---
+
+  - git: push
+```output
+[ git: push ] Mon Dec 07 11:50:06 2026
+```
 
 ---
 
